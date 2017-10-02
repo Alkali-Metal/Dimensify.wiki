@@ -1,0 +1,2 @@
+# Overview
+Dimensify is a world management plugin that allows the user complete control over the worlds and how they can interact with each other whilst still remaining easy to use. Dimensify also integrates perfectly with Permissify as they were coded alongside each other.
