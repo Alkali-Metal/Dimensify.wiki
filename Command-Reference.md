@@ -3,9 +3,6 @@
 `<Argument>`  This indicates an argument which is optional.
 
 
-
-
-
 ## Creating A World
 ```
 /dimensify create [dimension_type] [world_name]
@@ -13,7 +10,11 @@
 Creates a world with the specified `[dimension_type]` with the name of `[world_name]`
 
 
-
+## Deleting a World
+```
+/dimensify delete [world_name]
+```
+Deletes the world with the name of `[world_name]`
 
 
 ## Changing A Player's World
@@ -21,9 +22,6 @@ Creates a world with the specified `[dimension_type]` with the name of `[world_n
 /dimensify send [player] [world_name]
 ```
 Sends the specified `[player]` to the corresponding `[world_name]`
-
-
-
 
 
 ## Changing Your Own World
